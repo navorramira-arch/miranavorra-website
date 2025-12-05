@@ -1,0 +1,109 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #5a2ec9;
+    padding: 15px 20px;
+    color: white;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* IMAGE */
+.image-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+/* PROFILE CARD */
+.profile, .about {
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.profile h2, .about h2 {
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+/* RESPONSIVE: TABLET */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        background: #5a2ec9;
+        top: 60px;
+        right: 20px;
+        width: 160px;
+        border-radius: 8px;
+        text-align: right;
+        padding: 10px;
+        flex-direction: column;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+/* RESPONSIVE: MOBILE */
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .profile, .about {
+        margin: 10px;
+    }
+}
